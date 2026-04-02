@@ -1,0 +1,33 @@
+/* === BUTTONS === */
+.btn-green {
+  background-color: #2ecc71;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-green:hover {
+  background-color: #27ae60;
+}
+
+.btn-outline {
+  background-color: white;
+  color: #2ecc71;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline-block;
+  text-decoration: none;
+  border: 2px solid #2ecc71;
+}
+
+.btn-outline:hover {
+  background-color: #f0fdf4;
+}

@@ -1,0 +1,24 @@
+/* === BANNER === */
+.banner {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("../../images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 52px;
+  margin-bottom: 16px;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 22px;
+  font-weight: 300;
+  opacity: 0.9;
+  margin-bottom: 36px;
+}
